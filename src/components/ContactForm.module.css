@@ -1,0 +1,26 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.status {
+  max-width: 62ch;
+  font-weight: 600;
+}
+
+.errorStatus {
+  color: var(--error);
+}
+
+:global(.primaryAction):disabled {
+  cursor: wait;
+}

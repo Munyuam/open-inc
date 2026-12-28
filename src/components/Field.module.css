@@ -1,0 +1,45 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.control {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  background: var(--white);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: 0;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+textarea.control {
+  min-height: 144px;
+  resize: vertical;
+}
+
+.control:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 2px;
+}
+
+.control[aria-invalid="true"] {
+  border: 2px solid var(--primary);
+}
+
+.error {
+  max-width: 62ch;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.error::before {
+  content: "Error: ";
+}

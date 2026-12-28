@@ -1,0 +1,30 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: clamp(32px, 4vw, 48px);
+}
+
+.filter {
+  min-height: 44px;
+  padding: 8px 20px;
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--line);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.filter:hover {
+  border-color: var(--primary);
+}
+
+.filter[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+
+.list {
+  display: grid;
+}

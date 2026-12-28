@@ -1,0 +1,61 @@
+.sectionTop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  max-width: 24ch;
+  margin-bottom: 20px;
+}
+
+.sectionTop .sectionTitle {
+  margin-bottom: 0;
+}
+
+.expertiseGrid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+
+.copy {
+  max-width: 60ch;
+  margin-bottom: 24px;
+  color: var(--slate);
+}
+
+.expertiseMedia {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.expertiseImage {
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.expertiseMedia:hover .expertiseImage {
+  transform: scale(1.04);
+}
+
+@media (min-width: 900px) {
+  .expertiseGrid {
+    grid-template-columns: 6fr 6fr;
+    gap: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .expertiseImage {
+    transition: none;
+  }
+}

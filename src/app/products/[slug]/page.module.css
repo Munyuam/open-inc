@@ -1,0 +1,170 @@
+.header {
+  background: var(--white);
+  padding-block: clamp(56px, 7vw, 104px);
+}
+
+.headerGrid {
+  display: grid;
+  gap: 48px;
+  align-items: center;
+}
+
+.headerCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.headerMedia {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  min-height: 280px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.headerImage {
+  object-fit: cover;
+}
+
+.sideVisual {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.875rem;
+  color: var(--slate);
+}
+
+.breadcrumb a {
+  color: var(--accent-dark);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+  max-width: 18ch;
+}
+
+.overview,
+.side {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  max-width: 22ch;
+}
+
+.highlights {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  max-width: 52ch;
+}
+
+.highlights li {
+  padding-left: 18px;
+  border-left: 3px solid var(--accent);
+  font-size: 1.125rem;
+}
+
+.placeholderText {
+  color: var(--slate);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 8px;
+}
+
+.facts {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.facts dt {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+.facts dd {
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.nextLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  border-bottom: 3px solid var(--accent);
+}
+
+.nextLink svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (min-width: 900px) {
+  .headerGrid {
+    grid-template-columns: 7fr 5fr;
+    gap: 64px;
+  }
+
+  .overview {
+    grid-column: 1 / 7;
+  }
+
+  .side {
+    grid-column: 8 / 13;
+    align-self: start;
+  }
+}
