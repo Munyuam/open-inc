@@ -54,6 +54,7 @@ const javaLines = [
   '    );',
   '',
   '    public static final Subsidiary[] SUBSIDIARIES = {',
+  '        new Subsidiary("OpenServers", "Server infrastructure"),',
   '        new Subsidiary("[Name to be supplied]", "[Focus to be supplied]")',
   '    };',
   '}',
@@ -158,7 +159,7 @@ export default function HomePage() {
             <div className={styles.logoStrip} aria-label="Portfolio">
               <span>Open</span>
               <span>Budgtr</span>
-              <span>[Subsidiary to be supplied]</span>
+              <span>OpenServers</span>
             </div>
           </div>
         </section>
@@ -224,8 +225,8 @@ export default function HomePage() {
                       </div>
                       <div className={styles.statCard}>
                         <span>Subsidiaries</span>
-                        <strong>[ ]</strong>
-                        <small>Details to be supplied</small>
+                        <strong>01</strong>
+                        <small>OpenServers</small>
                       </div>
                     </div>
                     <div className={styles.activityHead}>

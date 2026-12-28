@@ -75,12 +75,12 @@ export default function CompanyPage() {
               </h2>
               <div className={styles.subsidiary}>
                 <p>
-                  Open is one company with different subsidiaries. Names,
-                  leadership and operating details are marked as placeholders
-                  until they are supplied.
+                  Open is one company with different subsidiaries. OpenServers
+                  is one of them, focused on server and hosting infrastructure.
                 </p>
                 <p>
-                  <span className="placeholder">[Subsidiary details to be supplied]</span>
+                  Other brands and operating details will be shared when they
+                  are ready.
                 </p>
                 <Link href="/subsidiaries" className="secondaryLink">
                   See the company structure

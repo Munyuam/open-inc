@@ -21,8 +21,8 @@ const subsidiaries = [
   {
     number: "02",
     label: "Subsidiary",
-    name: "[Subsidiary name to be supplied]",
-    text: "[Focus, products and operating details to be supplied]",
+    name: "OpenServers",
+    text: "Server and hosting infrastructure that supports reliable digital products and services.",
   },
   {
     number: "03",
@@ -89,7 +89,7 @@ export default function SubsidiariesPage() {
                   <li key={item.number} className={styles.card}>
                     <span className={styles.number}>{item.number}</span>
                     <span className={styles.label}>{item.label}</span>
-                    <h3 className={item.number === "01" ? undefined : styles.placeholderTitle}>
+                    <h3 className={item.name.startsWith("[") ? styles.placeholderTitle : undefined}>
                       {item.name}
                     </h3>
                     <p>{item.text}</p>
