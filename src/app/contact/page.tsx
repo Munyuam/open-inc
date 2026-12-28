@@ -89,7 +89,7 @@ export default function ContactPage() {
               <span className="eyebrow">Process</span>
               <h2 id="next-heading">What happens next</h2>
             </div>
-            <Reveal>
+            <Reveal className={styles.stepsWrap}>
               <ol className={`grid ${styles.steps}`}>
                 {nextSteps.map((item, index) => (
                   <li key={item.title} className={styles.step}>
