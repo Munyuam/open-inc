@@ -2,7 +2,7 @@
 
 This is the official website for **Open**, a digital product company based in Blantyre, Malawi.
 
-Open designs, builds and supports digital products. The site shows who Open is, what the company does, and the products Open owns and runs. The first published product is **Budgtr**, a budgeting app for Android.
+Open designs, builds and supports digital products. The site shows who Open is, what the company does, and the products Open owns and runs.
 
 ## Pages
 
@@ -21,10 +21,6 @@ Open designs, builds and supports digital products. The site shows who Open is, 
 - Email: manyumasichinga66@gmail.com
 - Phone: +265 9828902705
 - Location: Blantyre, Malawi
-
-## Product links
-
-Budgtr has its own site at <https://budgtr.openinc.site/>. The Budgtr page gives a short summary and sends visitors there for more details and to download the app.
 
 ## Tech
 
