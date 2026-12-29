@@ -20,7 +20,7 @@ export function Logo({ size = 36, title, className }: LogoProps) {
     >
       {title ? <title>{title}</title> : null}
       <path d="M0 0H128V158H104V24H24V158H0Z" />
-      <path d="M29 24.5L73 46V137L29 158Z" />
+      <path d="M29 24.5L73 46V137L29 158Z" fill="var(--accent)" />
     </svg>
   );
 }
