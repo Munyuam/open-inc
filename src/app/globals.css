@@ -397,7 +397,13 @@ body:has(details[open]) {
 }
 
 @media (max-width: 899px) {
-  .visual {
+  .visual,
+  section[aria-labelledby="sdk-heading"],
+  section[aria-labelledby="faq-heading"],
+  section[aria-labelledby="expertise-heading"],
+  section[aria-labelledby="structure-heading"],
+  section[aria-labelledby="standards-heading"],
+  section[aria-labelledby="next-heading"] {
     display: none;
   }
 }
