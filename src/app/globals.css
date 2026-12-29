@@ -391,3 +391,13 @@ svg {
     transition-duration: 0.01ms !important;
   }
 }
+
+body:has(details[open]) {
+  overflow: hidden;
+}
+
+@media (max-width: 899px) {
+  .visual {
+    display: none;
+  }
+}

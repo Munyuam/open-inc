@@ -696,3 +696,12 @@
     transition: none;
   }
 }
+
+@media (max-width: 899px) {
+  .logoStrip,
+  .workspace,
+  .platformMedia,
+  .codeWindow {
+    display: none;
+  }
+}

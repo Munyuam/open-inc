@@ -51,7 +51,8 @@ export function Header({ current }: HeaderProps) {
             >
               <path d="M4 6h16M4 12h16M4 18h16" />
             </svg>
-            <span>Menu</span>
+            <span className={styles.menuLabel}>Menu</span>
+            <span className={styles.closeLabel}>Close</span>
           </summary>
           <nav aria-label="Mobile" className={styles.mobilePanel}>
             <ul className={styles.mobileList}>
