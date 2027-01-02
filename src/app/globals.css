@@ -1,13 +1,14 @@
 :root {
   --primary: #1c1c1c;
-  --secondary: #0085ff;
+  --secondary: #0057b8;
   --white: #ffffff;
-  --accent: #0085ff;
-  --accent-light: #4da8ff;
-  --accent-dark: #0067c7;
+  --accent: #0057b8;
+  --accent-light: #4a9be8;
+  --accent-dark: #002b5c;
+  --pale: #e4edf8;
   --slate: #5f6368;
   --surface: #fafafa;
-  --surface-tint: rgba(0, 133, 255, 0.07);
+  --surface-tint: rgba(0, 87, 184, 0.08);
   --line: #dedde0;
   --line-light: rgba(255, 255, 255, 0.18);
   --radius: 12px;
@@ -106,7 +107,7 @@ a:hover {
 
 .bandNavy :focus-visible,
 .siteFooter :focus-visible {
-  outline-color: var(--accent-light);
+  outline-color: var(--accent-dark);
 }
 
 button,
@@ -197,7 +198,7 @@ svg {
   align-items: center;
   min-height: 36px;
   padding: 6px 14px;
-  background: linear-gradient(180deg, #1994ff 0%, var(--accent) 100%);
+  background: linear-gradient(180deg, #1a74d6 0%, var(--accent) 100%);
   color: var(--primary);
   border: 1px solid var(--accent);
   border-radius: 8px;

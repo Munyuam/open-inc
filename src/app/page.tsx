@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
-import { ApproachIllustration } from "@/components/illustrations/SiteIllustrations";
+import { Logo } from "@/components/Logo";
+import {
+  ApproachIllustration,
+  CompanyIllustration,
+  ContactIllustration,
+  ExpertiseIllustration,
+  ProductVisual,
+} from "@/components/illustrations/SiteIllustrations";
 import { Reveal } from "@/components/Reveal";
 import { WorkRow } from "@/components/WorkRow";
 import { products } from "@/lib/products";
@@ -137,29 +144,58 @@ export default function HomePage() {
       <Header current="/" />
       <main id="main" tabIndex={-1}>
         <section className={styles.hero} aria-labelledby="home-heading">
-          <div className={`container ${styles.heroInner}`}>
-            <Link href="/company" className={styles.announcement}>
-              <span>Building dependable software since day one</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" focusable="false">
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </Link>
-            <h1 id="home-heading" className={styles.heroTitle}>
-              Building digital products for
-              <br />
-              people and teams
-            </h1>
-            <p className={styles.heroLead}>
-              Digital product design and delivery, focused on software that
-              stays useful after launch.
-            </p>
-            <Link href="/products" className={styles.heroCta}>
-              Explore products
-            </Link>
-            <div className={styles.logoStrip} aria-label="Portfolio">
-              <span>Open</span>
-              <span>Budgtr</span>
-              <span>OpenServers</span>
+          <div className={`container ${styles.heroStage}`}>
+            <div className={styles.tileCol} aria-hidden="true">
+              <figure className={styles.tile}>
+                <div className={styles.brandArt}>
+                  <Logo size={64} />
+                </div>
+                <figcaption>Open</figcaption>
+              </figure>
+              <figure className={styles.tile}>
+                <div className={styles.tileArt}>
+                  <CompanyIllustration className="visual" />
+                </div>
+                <figcaption>Company</figcaption>
+              </figure>
+              <figure className={styles.tile}>
+                <div className={styles.tileArt}>
+                  <ContactIllustration className="visual" />
+                </div>
+                <figcaption>Contact</figcaption>
+              </figure>
+            </div>
+
+            <div className={styles.heroInner}>
+              <h1 id="home-heading" className={styles.heroTitle}>
+                Building digital products for
+                <br />
+                people and teams
+              </h1>
+              <Link href="/products" className={styles.heroCta}>
+                Explore products
+              </Link>
+            </div>
+
+            <div className={`${styles.tileCol} ${styles.tileColRight}`} aria-hidden="true">
+              <figure className={styles.tile}>
+                <div className={styles.tileArt}>
+                  <ProductVisual slug="budgtr" className="visual" />
+                </div>
+                <figcaption>Budgtr</figcaption>
+              </figure>
+              <figure className={styles.tile}>
+                <div className={styles.tileArt}>
+                  <ProductVisual slug="openservers" className="visual" />
+                </div>
+                <figcaption>OpenServers</figcaption>
+              </figure>
+              <figure className={styles.tile}>
+                <div className={styles.tileArt}>
+                  <ExpertiseIllustration className="visual" />
+                </div>
+                <figcaption>Products</figcaption>
+              </figure>
             </div>
           </div>
         </section>

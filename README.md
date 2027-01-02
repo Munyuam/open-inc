@@ -30,7 +30,7 @@ Open designs, builds and supports digital products. The site shows who Open is, 
 - CSS Modules with global brand tokens in `src/app/globals.css`
 - Resend for the contact form email
 
-Brand colours: black `#1c1c1c`, blue `#0085ff`, light blue `#4da8ff`, pale `#eef4fc`, line `#cfe1fa` and white.
+Brand colours: black `#1c1c1c`, blue `#0057b8`, mid blue `#4a9be8`, deep blue `#002b5c`, pale `#e4edf8`, line `#dedde0` and white.
 
 ## Project structure
 

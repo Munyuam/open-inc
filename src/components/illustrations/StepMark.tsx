@@ -12,11 +12,11 @@ export function StepMark({ step }: StepMarkProps) {
       aria-hidden="true"
       focusable="false"
     >
-      <rect width="56" height="56" fill={isAmber ? "#4da8ff" : "#1c1c1c"} />
+      <rect width="56" height="56" fill={isAmber ? "#4a9be8" : "#1c1c1c"} />
       {step === 1 ? (
         <>
-          <circle cx="28" cy="28" r="12" fill="none" stroke={isAmber ? "#1c1c1c" : "#4da8ff"} strokeWidth="4" />
-          <circle cx="28" cy="28" r="4" fill={isAmber ? "#1c1c1c" : "#4da8ff"} />
+          <circle cx="28" cy="28" r="12" fill="none" stroke={isAmber ? "#1c1c1c" : "#4a9be8"} strokeWidth="4" />
+          <circle cx="28" cy="28" r="4" fill={isAmber ? "#1c1c1c" : "#4a9be8"} />
         </>
       ) : null}
       {step === 2 ? (
@@ -28,9 +28,9 @@ export function StepMark({ step }: StepMarkProps) {
       ) : null}
       {step === 3 ? (
         <>
-          <rect x="14" y="30" width="8" height="12" fill="#4da8ff" />
-          <rect x="24" y="22" width="8" height="20" fill="#4da8ff" />
-          <rect x="34" y="14" width="8" height="28" fill="#4da8ff" />
+          <rect x="14" y="30" width="8" height="12" fill="#4a9be8" />
+          <rect x="24" y="22" width="8" height="20" fill="#4a9be8" />
+          <rect x="34" y="14" width="8" height="28" fill="#4a9be8" />
         </>
       ) : null}
       {step === 4 ? (
@@ -38,8 +38,8 @@ export function StepMark({ step }: StepMarkProps) {
       ) : null}
       {step === 5 ? (
         <>
-          <circle cx="28" cy="28" r="14" fill="none" stroke="#4da8ff" strokeWidth="4" />
-          <path d="M28 14A14 14 0 0 1 42 28H28Z" fill="#4da8ff" />
+          <circle cx="28" cy="28" r="14" fill="none" stroke="#4a9be8" strokeWidth="4" />
+          <path d="M28 14A14 14 0 0 1 42 28H28Z" fill="#4a9be8" />
         </>
       ) : null}
       {step === 6 ? (

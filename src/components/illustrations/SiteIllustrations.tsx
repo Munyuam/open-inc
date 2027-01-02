@@ -3,9 +3,9 @@ type VisualProps = {
 };
 
 const INK = "#1c1c1c";
-const BLUE = "#0085ff";
-const SKY = "#4da8ff";
-const PALE = "#eef4fc";
+const BLUE = "#0057b8";
+const SKY = "#4a9be8";
+const PALE = "#e4edf8";
 const LINE = "#cfe1fa";
 const WHITE = "#ffffff";
 

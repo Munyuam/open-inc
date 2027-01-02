@@ -1,154 +1,134 @@
 .footer {
-  background: var(--primary);
-  color: var(--white);
-  border-top: 4px solid var(--accent);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 650px;
+  padding: 166px var(--content-gutter, clamp(20px, 4vw, 48px)) 48px;
+  background: linear-gradient(180deg, #eaeaea 0 155px, var(--white) 155px);
+  color: var(--primary);
 }
 
-.top {
+.content {
+  position: relative;
+  z-index: 1;
+  width: 419px;
+  max-width: 100%;
+}
+
+.mark {
+  display: block;
+  width: 48px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.mark:hover {
+  color: var(--accent-dark);
+}
+
+.nav {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
-  padding-block: clamp(56px, 8vw, 104px);
-  border-bottom: 1px solid var(--line-light);
+  margin-top: 32px;
 }
 
-.statement {
-  font-size: clamp(2.5rem, 7vw, 6rem);
-  line-height: 0.98;
-  letter-spacing: -0.045em;
-  max-width: 16ch;
-}
-
-.statement em {
-  font-style: normal;
-  color: var(--accent-light);
-}
-
-.contactCta {
+.link {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
-  min-height: 48px;
-  font-size: 1.125rem;
+  min-height: 40px;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 24px;
   font-weight: 600;
-  color: var(--white);
-  text-decoration: none;
-  border-bottom: 3px solid var(--accent);
-}
-
-.contactCta svg {
-  width: 22px;
-  height: 22px;
-  transition: transform 200ms ease;
-}
-
-.contactCta:hover svg {
-  transform: translateX(6px);
-}
-
-.inner {
-  display: grid;
-  gap: 40px;
-  padding-block: clamp(48px, 6vw, 72px);
-}
-
-.brand {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.brandRow {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  color: var(--white);
-}
-
-.brandName {
-  font-size: 1.75rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--white);
-}
-
-.brand p,
-.column p {
-  color: rgba(255, 255, 255, 0.82);
-  font-size: 0.9375rem;
-}
-
-.column {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.heading {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent-light);
-}
-
-.links {
-  display: grid;
-  gap: 8px;
-}
-
-.links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 36px;
-  color: var(--white);
+  line-height: 1;
+  letter-spacing: 0.001em;
+  color: var(--primary);
   text-decoration: none;
 }
 
-.links a:hover,
-.contactCta:hover {
-  color: var(--accent-light);
+.link:hover {
+  background: var(--pale);
+  color: var(--accent-dark);
+  text-decoration: none;
 }
 
-.bottom {
+.details {
+  margin-top: 0;
+  padding-top: clamp(180px, 28vw, 360px);
+  color: var(--slate);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.001em;
+}
+
+.details small {
+  font-size: inherit;
+}
+
+.details p {
+  margin-top: 16px;
+  max-width: 42ch;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.wordmark svg {
+  width: 13px;
+  height: 16px;
+}
+
+.contact {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 24px;
-  padding-block: 20px 32px;
-  border-top: 1px solid var(--line-light);
-  font-size: 0.875rem;
+  align-items: center;
+  gap: 4px 8px;
 }
 
-.bottom p {
-  color: rgba(255, 255, 255, 0.72);
+.contact a {
+  color: inherit;
+  text-decoration: none;
 }
 
-@media (min-width: 720px) {
-  .inner {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
-  }
-
-  .brand {
-    grid-column: span 3;
-    max-width: 60ch;
-  }
+.contact a:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
 }
 
-@media (min-width: 1040px) {
-  .inner {
-    grid-template-columns: 5fr 3fr 4fr;
+@media (max-width: 700px) {
+  .footer {
+    min-height: 0;
+    padding-top: 24px;
+    padding-bottom: 32px;
+    background: var(--white);
   }
 
-  .brand {
-    grid-column: auto;
+  .content {
+    width: 100%;
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .contactCta svg {
-    transition: none;
+  .mark {
+    width: 42px;
+  }
+
+  .nav {
+    margin-top: 24px;
+  }
+
+  .link {
+    font-size: 22px;
+  }
+
+  .details {
+    margin-top: 32px;
+    padding-top: 0;
+    max-width: 419px;
   }
 }
