@@ -48,7 +48,9 @@ export function ApproachIllustration({ className }: VisualProps) {
       <g>
         <rect x="110" y="120" width="420" height="150" rx="22" fill={WHITE} stroke={LINE} strokeWidth="2" />
         <circle cx="170" cy="195" r="32" fill={BLUE} />
-        <path d="M156 195l10 10 20-22" stroke={WHITE} strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="159" cy="190" r="4" fill={WHITE} />
+        <circle cx="181" cy="190" r="4" fill={WHITE} />
+        <path d="M159 203Q170 213 181 203" stroke={WHITE} strokeWidth="3" fill="none" strokeLinecap="round" />
         <rect x="224" y="164" width="190" height="18" rx="9" fill={INK} />
         <rect x="224" y="198" width="250" height="12" rx="6" fill="#b9c8dd" />
         <rect x="224" y="222" width="160" height="12" rx="6" fill="#b9c8dd" />
@@ -71,7 +73,9 @@ export function ApproachIllustration({ className }: VisualProps) {
       <g>
         <rect x="110" y="520" width="420" height="150" rx="22" fill={WHITE} stroke={LINE} strokeWidth="2" />
         <circle cx="170" cy="595" r="32" fill={INK} />
-        <circle cx="170" cy="595" r="12" fill={BLUE} />
+        <circle cx="159" cy="589" r="4" fill={WHITE} />
+        <circle cx="181" cy="589" r="4" fill={WHITE} />
+        <path d="M159 602Q170 612 181 602" stroke={SKY} strokeWidth="3" fill="none" strokeLinecap="round" />
         <rect x="224" y="564" width="170" height="18" rx="9" fill={INK} />
         <rect x="224" y="598" width="240" height="12" rx="6" fill="#b9c8dd" />
         <rect x="224" y="622" width="130" height="12" rx="6" fill="#b9c8dd" />
@@ -146,6 +150,9 @@ export function ProductsIllustration({ className }: VisualProps) {
 
       <rect x="70" y="420" width="160" height="96" rx="18" fill={BLUE} />
       <circle cx="108" cy="454" r="16" fill={WHITE} />
+      <circle cx="102" cy="451" r="2.5" fill={INK} />
+      <circle cx="114" cy="451" r="2.5" fill={INK} />
+      <path d="M102 458Q108 463 114 458" stroke={INK} strokeWidth="2" fill="none" strokeLinecap="round" />
       <rect x="136" y="444" width="70" height="10" rx="5" fill={WHITE} />
       <rect x="136" y="464" width="46" height="8" rx="4" fill={WHITE} opacity="0.65" />
       <rect x="94" y="488" width="112" height="8" rx="4" fill={WHITE} opacity="0.35" />
@@ -237,9 +244,17 @@ export function CompanyIllustration({ className }: VisualProps) {
       <rect x="520" y="170" width="170" height="320" rx="20" fill={WHITE} stroke={LINE} strokeWidth="2" />
 
       <circle cx="195" cy="220" r="26" fill={BLUE} />
+      <circle cx="186" cy="216" r="3.5" fill={WHITE} />
+      <circle cx="204" cy="216" r="3.5" fill={WHITE} />
+      <path d="M186 226Q195 234 204 226" stroke={WHITE} strokeWidth="2.5" fill="none" strokeLinecap="round" />
       <circle cx="400" cy="160" r="26" fill={WHITE} />
-      <circle cx="400" cy="160" r="11" fill={BLUE} />
+      <circle cx="391" cy="156" r="3.5" fill={INK} />
+      <circle cx="409" cy="156" r="3.5" fill={INK} />
+      <path d="M391 166Q400 174 409 166" stroke={BLUE} strokeWidth="2.5" fill="none" strokeLinecap="round" />
       <circle cx="605" cy="220" r="26" fill={BLUE} />
+      <circle cx="596" cy="216" r="3.5" fill={WHITE} />
+      <circle cx="614" cy="216" r="3.5" fill={WHITE} />
+      <path d="M596 226Q605 234 614 226" stroke={WHITE} strokeWidth="2.5" fill="none" strokeLinecap="round" />
 
       <g fill={INK}>
         <rect x="146" y="280" width="98" height="14" rx="7" />
@@ -295,6 +310,9 @@ export function ContactIllustration({ className }: VisualProps) {
       <path d="M536 240l-6 34 38-34" fill={INK} />
       <rect x="532" y="150" width="120" height="12" rx="6" fill={WHITE} />
       <rect x="532" y="174" width="80" height="9" rx="4.5" fill={SKY} />
+      <circle cx="564" cy="208" r="4" fill={WHITE} />
+      <circle cx="584" cy="208" r="4" fill={WHITE} />
+      <path d="M564 219Q574 227 584 219" stroke={SKY} strokeWidth="3" fill="none" strokeLinecap="round" />
 
       <rect x="90" y="330" width="190" height="120" rx="24" fill={BLUE} />
       <path d="M244 450l8 34-40-34" fill={BLUE} />
@@ -344,6 +362,9 @@ export function SubsidiariesIllustration({ className }: VisualProps) {
       <g>
         <rect x="75" y="330" width="180" height="150" rx="20" fill={WHITE} stroke={LINE} strokeWidth="2" />
         <circle cx="120" cy="375" r="20" fill={BLUE} />
+        <circle cx="113" cy="371" r="3" fill={WHITE} />
+        <circle cx="127" cy="371" r="3" fill={WHITE} />
+        <path d="M113 380Q120 386 127 380" stroke={WHITE} strokeWidth="2.5" fill="none" strokeLinecap="round" />
         <rect x="104" y="415" width="120" height="12" rx="6" fill={INK} />
         <rect x="104" y="439" width="84" height="9" rx="4.5" fill="#9fb2ca" />
         <rect x="104" y="462" width="100" height="9" rx="4.5" fill="#b9c8dd" />
@@ -351,6 +372,9 @@ export function SubsidiariesIllustration({ className }: VisualProps) {
       <g>
         <rect x="310" y="330" width="180" height="150" rx="20" fill={BLUE} />
         <circle cx="355" cy="375" r="20" fill={WHITE} />
+        <circle cx="348" cy="371" r="3" fill={BLUE} />
+        <circle cx="362" cy="371" r="3" fill={BLUE} />
+        <path d="M348 380Q355 386 362 380" stroke={BLUE} strokeWidth="2.5" fill="none" strokeLinecap="round" />
         <rect x="339" y="415" width="120" height="12" rx="6" fill={WHITE} />
         <rect x="339" y="439" width="84" height="9" rx="4.5" fill={WHITE} opacity="0.7" />
         <rect x="339" y="462" width="100" height="9" rx="4.5" fill={WHITE} opacity="0.5" />
@@ -358,7 +382,9 @@ export function SubsidiariesIllustration({ className }: VisualProps) {
       <g>
         <rect x="545" y="330" width="180" height="150" rx="20" fill={WHITE} stroke={LINE} strokeWidth="2" />
         <circle cx="590" cy="375" r="20" fill={INK} />
-        <circle cx="590" cy="375" r="8" fill={BLUE} />
+        <circle cx="583" cy="371" r="3" fill={WHITE} />
+        <circle cx="597" cy="371" r="3" fill={WHITE} />
+        <path d="M583 380Q590 386 597 380" stroke={SKY} strokeWidth="2.5" fill="none" strokeLinecap="round" />
         <rect x="574" y="415" width="120" height="12" rx="6" fill={INK} />
         <rect x="574" y="439" width="84" height="9" rx="4.5" fill="#9fb2ca" />
         <rect x="574" y="462" width="100" height="9" rx="4.5" fill="#b9c8dd" />

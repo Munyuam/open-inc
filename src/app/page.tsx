@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CompanyBoard } from "@/components/CompanyBoard";
 import { Header } from "@/components/Header";
 import { Logo } from "@/components/Logo";
+import { OpenBuddy } from "@/components/OpenBuddy";
 import {
   ApproachIllustration,
   CompanyIllustration,
@@ -35,77 +37,30 @@ const capabilities = [
   },
 ];
 
-const sidebarItems = ["Pages", "Products", "Subsidiaries", "Activity", "Insights", "Tags"];
-
-const javaLines = [
-  'public final class OpenStructure {',
-  '    public static final String COMPANY = "Open";',
-  '    public static final String FOCUS = "Digital products";',
-  '',
-  '    public enum Stage { PUBLISHED, IN_PREPARATION, PLANNED }',
-  '',
-  '    public record Product(',
-  '        String name,',
-  '        String platform,',
-  '        String url,',
-  '        Stage stage',
-  '    ) {}',
-  '',
-  '    public record Subsidiary(String name, String focus) {}',
-  '',
-  '    public static final Product BUDGTR = new Product(',
-  '        "Budgtr",',
-  '        "Android",',
-  '        "https://budgtr.openinc.site/",',
-  '        Stage.PUBLISHED',
-  '    );',
-  '',
-  '    public static final Subsidiary[] SUBSIDIARIES = {',
-  '        new Subsidiary("OpenServers", "Server infrastructure"),',
-  '        new Subsidiary("[Name to be supplied]", "[Focus to be supplied]")',
-  '    };',
-  '}',
+const recordRows = [
+  {
+    tag: "Company",
+    name: "Open",
+    detail: "Digital product design and delivery · Blantyre, Malawi",
+  },
+  {
+    tag: "Live product",
+    name: "Budgtr",
+    detail: "Android · budgtr.openinc.site",
+  },
+  {
+    tag: "Subsidiary",
+    name: "OpenServers",
+    detail: "Server infrastructure",
+  },
+  {
+    tag: "Next slot",
+    name: "Open for a teammate",
+    detail: "Shared once confirmed",
+  },
 ];
 
-const javaKeywords = new Set([
-  "public",
-  "static",
-  "final",
-  "class",
-  "enum",
-  "record",
-  "new",
-  "void",
-]);
-
-const javaTypes = new Set(["String", "int", "Product", "Subsidiary", "Stage", "OpenStructure"]);
-
-const toneClass = {
-  string: styles.string,
-  keyword: styles.keyword,
-  type: styles.type,
-  muted: styles.codeMuted,
-} as const;
-
-function tokenizeJava(line: string) {
-  return line
-    .split(/("[^"]*"|\b[A-Za-z_]\w*\b)/g)
-    .filter(Boolean)
-    .map((token, index) => {
-      let tone: keyof typeof toneClass | undefined;
-      if (token.startsWith('"')) tone = "string";
-      else if (javaKeywords.has(token)) tone = "keyword";
-      else if (javaTypes.has(token)) tone = "type";
-      else if (token.includes("[") && token.includes("]")) tone = "muted";
-      return (
-        <span key={index} className={tone ? toneClass[tone] : undefined}>
-          {token}
-        </span>
-      );
-    });
-}
-
-const sdkFeatures = [
+const recordFeatures = [
   {
     title: "Plain language, versioned",
     text: "One current record of products, platforms and subsidiary slots, written so a new team can pick it up without a meeting.",
@@ -200,107 +155,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className={styles.workspace} aria-labelledby="workspace-heading">
-          <div className={styles.laptop}>
-            <div className={styles.laptopLid}>
-              <div className={styles.laptopScreen}>
-                <div className={styles.workspaceFrame}>
-                  <div className={styles.appShell}>
-                <aside className={styles.appSidebar} aria-hidden="true">
-                  <div className={styles.sidebarTop}>
-                    <span className={styles.backIcon}>
-                      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2">
-                        <path d="M12 4l-6 6 6 6" />
-                      </svg>
-                    </span>
-                    <span>Manage</span>
-                    <svg className={styles.panelIcon} viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6">
-                      <rect x="2" y="3" width="16" height="14" rx="2" />
-                      <path d="M7 3v14" />
-                    </svg>
-                  </div>
-                  <ul className={styles.sidebarList}>
-                    {sidebarItems.map((item) => (
-                      <li key={item}>
-                        <span className={item === "Products" ? styles.sidebarActive : undefined}>
-                          {item}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </aside>
-                <div className={styles.appMain}>
-                  <div className={styles.appTopbar}>
-                    <div className={styles.search}>
-                      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-                        <circle cx="9" cy="9" r="5.5" />
-                        <path d="M13 13l4 4" />
-                      </svg>
-                      <span>Search</span>
-                    </div>
-                    <span className={styles.appBadge}>Open Content</span>
-                  </div>
-                  <div className={styles.appBody}>
-                    <div className={styles.appInsights}>
-                      <div>
-                        <span className={styles.muted}>Workspace</span>
-                        <h2 id="workspace-heading">Insights</h2>
-                      </div>
-                      <span className={styles.filter}>Current record</span>
-                    </div>
-                    <div className={styles.statStrip}>
-                      <div className={styles.statCard}>
-                        <span>Products</span>
-                        <strong>01</strong>
-                        <small>Budgtr · Published</small>
-                      </div>
-                      <div className={styles.statCard}>
-                        <span>Focus</span>
-                        <strong>Software</strong>
-                        <small>Design, build and care</small>
-                      </div>
-                      <div className={styles.statCard}>
-                        <span>Subsidiaries</span>
-                        <strong>01</strong>
-                        <small>OpenServers</small>
-                      </div>
-                    </div>
-                    <div className={styles.activityHead}>
-                      <h3>Company Activity</h3>
-                      <span>Current record</span>
-                    </div>
-                    <div className={styles.tableScroll}>
-                      <table className={styles.table}>
-                        <thead>
-                          <tr>
-                            <th scope="col">Name</th>
-                            <th scope="col">Type</th>
-                            <th scope="col">Status</th>
-                            <th scope="col">Details</th>
-                            <th scope="col">Link</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          <tr>
-                            <td>Budgtr</td>
-                            <td>Product</td>
-                            <td>
-                              <span className={styles.statusPublished}>Published</span>
-                            </td>
-                            <td>Android</td>
-                            <td>budgtr.openinc.site</td>
-                          </tr>
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                </div>
-              </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <CompanyBoard />
 
         <section className="band bandWhite" aria-labelledby="platform-heading">
           <div className={`container ${styles.platformLayout}`}>
@@ -356,43 +211,51 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className={styles.sdk} aria-labelledby="sdk-heading">
-          <div className={`container ${styles.sdkInner}`}>
-            <Reveal className={styles.sdkHead}>
-              <div className={styles.sdkBadges}>
+        <section className={styles.recordBand} aria-labelledby="record-heading">
+          <div className={`container ${styles.recordInner}`}>
+            <Reveal className={styles.recordHead}>
+              <div className={styles.recordBadges}>
                 <span className="badge">Specification</span>
                 <span className="badgeDark">Live record</span>
               </div>
-              <h2 id="sdk-heading">One record, written to be maintained</h2>
-              <p className={styles.sdkLead}>
+              <h2 id="record-heading">One record, written to be maintained</h2>
+              <p className={styles.recordLead}>
                 A plain, versioned account of what the company builds and supports,
                 written the way an experienced team would hand it over.
               </p>
             </Reveal>
-            <Reveal className={styles.codeWindow}>
-              <div className={styles.codeBar}>
-                <span className={styles.codeTab}>open.structure</span>
-                <span className={styles.codeMeta}>Java</span>
+            <Reveal className={styles.recordBoard}>
+              <div className={styles.recordBar}>
+                <span className={styles.recordTab}>Open · company record</span>
+                <span className={styles.recordMeta}>Blantyre, Malawi</span>
               </div>
-              <ol className={styles.codeLines}>
-                {javaLines.map((line, index) => (
-                  <li key={index}>
-                    <span className={styles.lineNo} aria-hidden="true">
-                      {index + 1}
-                    </span>
-                    <code>{tokenizeJava(line)}</code>
-                  </li>
-                ))}
-              </ol>
+              <div className={styles.recordBody}>
+                <div className={styles.recordMascot}>
+                  <OpenBuddy />
+                </div>
+                <ul className={styles.recordRows}>
+                  {recordRows.map((item) => (
+                    <li key={item.tag} className={styles.recordRow}>
+                      <span className={styles.recordTag}>{item.tag}</span>
+                      <div>
+                        <strong>{item.name}</strong>
+                        <span>{item.detail}</span>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </Reveal>
             <Reveal>
-              <ul className={styles.sdkFeatures}>
-                {sdkFeatures.map((item) => (
+              <ul className={styles.recordFeatures}>
+                {recordFeatures.map((item) => (
                   <li key={item.title}>
-                    <span className={styles.sdkIcon} aria-hidden="true">
-                      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8">
-                        <circle cx="10" cy="10" r="7" />
-                        <path d="M7 10l2 2 4-4" />
+                    <span className={styles.recordIcon} aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" fill="var(--white)" stroke="var(--primary)" strokeWidth="2" />
+                        <circle cx="9" cy="10.5" r="1.5" fill="var(--primary)" />
+                        <circle cx="15" cy="10.5" r="1.5" fill="var(--primary)" />
+                        <path d="M8.5 14.5Q12 18 15.5 14.5" stroke="var(--primary)" strokeWidth="2" strokeLinecap="round" />
                       </svg>
                     </span>
                     <div>
@@ -406,11 +269,22 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="band bandWhite" aria-labelledby="faq-heading">
+        <section className="band bandNavy" aria-labelledby="faq-heading">
           <div className="container">
             <Reveal>
               <div className={styles.faqHead}>
-                <h2 id="faq-heading">Frequently Asked Questions</h2>
+                <div>
+                  <span className="badge">Questions</span>
+                  <h2 id="faq-heading">Frequently Asked Questions</h2>
+                </div>
+                <svg className={styles.faqDoodle} viewBox="0 0 96 96" fill="none" aria-hidden="true" focusable="false">
+                  <path d="M12 20V32M6 26H18" stroke="var(--accent-light)" strokeWidth="4" strokeLinecap="round" />
+                  <path d="M78 70V82M72 76H84" stroke="var(--accent-light)" strokeWidth="4" strokeLinecap="round" />
+                  <circle cx="48" cy="48" r="30" fill="var(--accent)" stroke="var(--white)" strokeWidth="3" />
+                  <circle cx="38" cy="44" r="4" fill="var(--white)" />
+                  <circle cx="58" cy="44" r="4" fill="var(--white)" />
+                  <path d="M38 58Q48 68 58 58" stroke="var(--white)" strokeWidth="3.5" strokeLinecap="round" />
+                </svg>
               </div>
               <div className={styles.faqList}>
                 {faqs.map((item) => (

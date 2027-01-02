@@ -10,7 +10,7 @@
   padding: 8px 20px;
   background: transparent;
   color: var(--primary);
-  border: 1px solid var(--line);
+  border: 1.5px solid var(--primary);
   font-size: 0.9375rem;
   font-weight: 600;
 }

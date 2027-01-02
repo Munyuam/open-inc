@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
+import { OpenBuddy } from "@/components/OpenBuddy";
 import { NotFoundDiagnostic } from "./NotFoundDiagnostic";
 import styles from "./not-found.module.css";
 
@@ -14,11 +15,12 @@ export default function NotFound() {
     <>
       <Header current="" />
       <main id="main" tabIndex={-1}>
-        <section className={`band bandNavy ${styles.wrap}`} aria-labelledby="not-found-heading">
+        <section className={`band bandSand ${styles.wrap}`} aria-labelledby="not-found-heading">
           <div className={`container grid ${styles.inner}`}>
             <div className={styles.intro}>
               <span className={styles.statusLine}>Connection status · 404</span>
               <p className={styles.code}>404</p>
+              <OpenBuddy className={styles.buddy} />
               <h1 id="not-found-heading" className={styles.title}>
                 Requested resource not found
               </h1>

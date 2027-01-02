@@ -1,8 +1,8 @@
 .strip {
   overflow: hidden;
   background: var(--accent);
-  color: var(--primary);
-  border-block: 1px solid var(--primary);
+  color: var(--white);
+  border-block: 1.5px solid var(--primary);
 }
 
 .track {

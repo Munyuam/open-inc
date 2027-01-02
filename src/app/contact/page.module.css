@@ -1,6 +1,6 @@
 .formPanel {
   grid-column: 1 / -1;
-  border: 1px solid var(--line);
+  border: 1.5px solid var(--primary);
   border-radius: var(--radius-lg);
   background: var(--white);
   padding: clamp(24px, 3vw, 36px);

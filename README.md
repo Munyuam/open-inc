@@ -8,7 +8,7 @@ Open designs, builds and supports digital products. The site shows who Open is, 
 
 | Page | Path | What it covers |
 | --- | --- | --- |
-| Home | `/` | Announcement, hero, the Open approach, the code section with a laptop screen preview, products, expertise, subsidiaries and common questions |
+| Home | `/` | Hero, illustrated company board, the Open approach, products, specification section and common questions |
 | Products | `/products` | List of products, with links to each product page |
 | Product detail | `/products/[slug]` | Details for one product, with links to the official product site |
 | Company | `/company` | Who Open is and how the company is structured |
@@ -47,7 +47,7 @@ src/
 public/images/          Old photos (no longer used by the pages)
 ```
 
-All page visuals are hand-written SVG illustrations in `src/components/illustrations/`. The site does not use stock photos of people.
+All page visuals are hand-written SVG illustrations in `src/components/` and `src/components/illustrations/`. The site does not use stock photos of people.
 
 ## Run the site locally
 

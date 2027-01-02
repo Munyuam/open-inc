@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { OpenBuddy } from "@/components/OpenBuddy";
 import styles from "./PageBanner.module.css";
 
 type PageBannerProps = {
@@ -25,7 +26,7 @@ export function PageBanner({ title, lead, actions, visual }: PageBannerProps) {
           <p className="lead">{lead}</p>
           {actions ? <div className={styles.actions}>{actions}</div> : null}
         </div>
-        {visual ? <div className={styles.media}>{visual}</div> : null}
+        <div className={styles.media}>{visual ?? <OpenBuddy className="visual" />}</div>
       </div>
     </section>
   );

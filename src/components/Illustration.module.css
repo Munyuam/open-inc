@@ -8,7 +8,7 @@
 .drawing {
   width: 100%;
   height: auto;
-  border: 1px solid var(--line);
+  border: 1.5px solid var(--primary);
 }
 
 .caption {
